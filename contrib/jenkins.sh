@@ -66,10 +66,6 @@ done
 cd "$base/src"
 make firmware
 
-# TRX Toolkit unit tests
-cd "$base/src/target/trx_toolkit"
-python3 -m unittest discover -v
-
 # Upload firmware to downloads.osmocom.org
 if [ "$PUBLISH" = "1" ]; then
 	"$base"/contrib/upload_firmware.sh

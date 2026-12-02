@@ -67,13 +67,8 @@ written with some idea of modularity in mind, i.e. we have
 
 === src/target/trx_toolkit ===
 
-A set of tools in Python for debugging TRX interface and creating
-a virtual Um-interface between OsmocomBB and OsmoBTS. For details,
-please refer:
-
-https://osmocom.org/projects/baseband/wiki/TRX_Interface
-https://osmocom.org/projects/baseband/wiki/FakeTRX
-target/trx_toolkit/README
+Deprecated in favor of osmo-trx-proxy. Find the old sources here:
+https://gitea.osmocom.org/phone-side/trx_toolkit
 
 === src/target_dsp/calypso ===
 

@@ -49,12 +49,6 @@ Multi-Arch: foreign
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Firmware loading and communication utility
 
-Package: osmocom-bb-trx-toolkit
-Architecture: any
-Multi-Arch: foreign
-Depends: python3
-Description: Tools for the TRX interface and emulating a virtual Um-interface
-
 Package: osmocom-bb-trxcon
 Architecture: any
 Multi-Arch: foreign
