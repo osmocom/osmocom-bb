@@ -12,6 +12,7 @@ OBJCOPY=objcopy
 DEBUGF=dwarf-2
 
 CFLAGS=-mcpu=arm7tdmi $(INCLUDES)
+CFLAGS += -std=gnu11 -fpermissive
 CFLAGS += -Wall -Wextra -Wcast-align -Wimplicit -Wunused
 CFLAGS += -Wswitch -Wredundant-decls -Wreturn-type -Wshadow -Wnested-externs
 CFLAGS += -Wbad-function-cast -Wsign-compare -Waggregate-return

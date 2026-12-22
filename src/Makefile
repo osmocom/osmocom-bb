@@ -27,7 +27,7 @@ shared/libosmocore/build-target/Makefile: shared/libosmocore/configure shared/li
 			--host=$(CROSS_HOST) --enable-embedded --disable-shared \
 			--disable-tests ac_cv_header_sys_select_h=no \
 			--disable-tests ac_cv_header_sys_socket_h=no \
-		CFLAGS="-Os -ffunction-sections -I$(TOPDIR)/target/firmware/include -nostartfiles -nodefaultlibs"
+		CFLAGS="-Os -ffunction-sections -I$(TOPDIR)/target/firmware/include -nostartfiles -nodefaultlibs -std=gnu11 -fpermissive"
 
 shared/libosmocore/build-target/src/.libs/libosmocore.a: shared/libosmocore/build-target/Makefile
 	cd shared/libosmocore/build-target && make
